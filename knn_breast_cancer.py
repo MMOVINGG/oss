@@ -46,7 +46,7 @@ class KNN:
 
 model = KNN()
 model.fit(X_train, y_train)
-y_classification = model.classification(X_test, k=3)
+y_classification = model.classification(X_test, k=10)
 
 accuracy = np.sum(np.array(y_classification) == np.array(y_test)) / len(y_test)
 print("정확도 :",accuracy)
