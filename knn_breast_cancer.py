@@ -7,12 +7,12 @@ Original file is located at
     https://colab.research.google.com/drive/13c0YZnxYYl39b8RD1RU_UlQgH-6-ILnq
 """
 
-from sklearn.datasets import load_breast_cancer
+from sklearn.datasets import load_wine
 from sklearn.model_selection import train_test_split
 from sklearn.neighbors import KNeighborsClassifier
 import numpy as np
 
-data = load_breast_cancer()
+data = load_wine()
 X = data.data
 y = data.target.tolist()
 
@@ -27,7 +27,7 @@ class KNN:
     self.train_x = X
     self.train_y = y
 
-  def classification(self, X, k = 3):
+  def classification(self, X, k = 10):
 
     y_classification = []
 
